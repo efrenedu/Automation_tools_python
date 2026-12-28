@@ -1,0 +1,136 @@
+{
+    "students_list": [
+        {
+            "estudiante": {
+                "cedula": "E-31696119",
+                "ID_Student": 31696119,
+                "nombre": "Jesus",
+                "apellido": "Perez",
+                "segundo_nombre": "Luis",
+                "segundo_apellido": "Martinez",
+                "salud": "de reposo",
+                "estatus": "activo",
+                "año_curso": "1",
+                "sector": "La Coromoto",
+                "municipio": "t",
+                "casa": "casa 698",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "masculino"
+            },
+            "representante": {
+                "cedula": "E-14229705",
+                "nombre": "Carlos",
+                "apellido": "Perez",
+                "segundo_nombre": "Luis",
+                "segundo_apellido": "Gomez",
+                "sector": "La Coromoto",
+                "municipio": "t",
+                "casa": "casa 698",
+                "telefono": "04246861836",
+                "correo": "Carlos1@gmail.com",
+                "ocupación": "Mecánico",
+                "parentesco": "hijo"
+            },
+            "sección": "5-A",
+            "tipo_inscripcion": "regular",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "V-32102117",
+                "ID_Student": 32102117,
+                "nombre": "Carlos",
+                "apellido": "Gomez",
+                "segundo_nombre": "Jesus",
+                "segundo_apellido": "Gomez",
+                "salud": "desnutrido",
+                "estatus": "activo",
+                "año_curso": "1",
+                "sector": "El Paseo",
+                "municipio": "a",
+                "casa": "casa 452",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "masculino"
+            },
+            "representante": {
+                "cedula": "E-17570890",
+                "nombre": "Sara",
+                "apellido": "Gomez",
+                "segundo_nombre": "Sofia",
+                "segundo_apellido": "Perez",
+                "sector": "El Paseo",
+                "municipio": "a",
+                "casa": "casa 452",
+                "telefono": "04247185141",
+                "correo": "Sara2@gmail.com",
+                "ocupación": "Enfermero/a",
+                "parentesco": "bisnieto"
+            },
+            "sección": "1-A",
+            "tipo_inscripcion": "regular",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "V-29601365",
+                "ID_Student": 29601365,
+                "nombre": "Elena",
+                "apellido": "Martinez",
+                "segundo_nombre": "Sara",
+                "segundo_apellido": "Gomez",
+                "salud": "desnutrido",
+                "estatus": "activo",
+                "año_curso": "3",
+                "sector": "Las Delicias",
+                "municipio": "o",
+                "casa": "casa 505",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "femenino"
+            },
+            "representante": {
+                "cedula": "E-11027777",
+                "nombre": "Carlos",
+                "apellido": "Martinez",
+                "segundo_nombre": "Luis",
+                "segundo_apellido": "Martinez",
+                "sector": "Las Delicias",
+                "municipio": "o",
+                "casa": "casa 505",
+                "telefono": "04242106966",
+                "correo": "Carlos3@gmail.com",
+                "ocupación": "Policía",
+                "parentesco": "bisnieta"
+            },
+            "sección": "4-A",
+            "tipo_inscripcion": "regular",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        }
+    ]
+}

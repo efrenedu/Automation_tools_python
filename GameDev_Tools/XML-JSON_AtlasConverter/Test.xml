@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="exampleImage.png" width="256" height="256">
+   <!--Textures-->
+   <sprite n="Tile_Name01.png" x="2" y="2" w="32" h="32" pX="0.0" pY="0.0" oX="0" oY="0" oW="32" oH="32"/>
+   <sprite n="Tile_Name02.png" x="36" y="2" w="32" h="32" pX="0.0" pY="0.0" oX="0" oY="0" oW="32" oH="32"/>
+   <sprite n="Tile_Name03.png" x="70" y="2" w="32" h="32" pX="0.0" pY="0.0" oX="0" oY="0" oW="32" oH="32"/>
+</TextureAtlas>

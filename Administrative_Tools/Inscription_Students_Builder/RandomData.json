@@ -1,0 +1,10 @@
+{
+  "Names_Male_List":["Carlos", "Oscar", "Luis", "Jesus", "Miguel"],
+  "Names_Female_List":["Sara", "Elena", "Carmen", "Daniela", "Sofia"],
+  "FullNames_List":["Hernandez", "Aguilar", "Martinez", "Perez", "Rodriguez", "Gomez"],
+  "Ocupations":["Policía", "Docente", "Comerciante", "Enfermero/a", "Mecánico"],
+  "Sectors":["El Limón","Caña de Azúcar","La Coromoto","Las Delicias","El Paseo"],
+  "Municipality_List":{"Caña de Azúcar":"Girardot","La Coromoto":"Girardot","Las Delicias":"Girardot", "El Paseo":"Mario Briceño Iragorry","El Limón":"Mario Briceño Iragorry"}
+    
+
+}
