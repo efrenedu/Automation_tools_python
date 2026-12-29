@@ -31,7 +31,6 @@ def convert_xmlToJson(input_file,output_file):
               "app":"Xml-JSON Atlas Converter",
               "version":"1.0",
               "image":atlas_image,
-              "format":"RGBA8888",
               "size":{"w":width_atlas,"h":height_atlas},
               "scale":"1"
           
@@ -68,6 +67,7 @@ def convert_xmlToJson(input_file,output_file):
       with open(output_file,"w",encoding="utf-8") as f:
          json.dump(json_data,f,indent=2)
       print("Convertion Success\n")
+      input("Exit?")
    except FileNotFoundError:
       print(f"Input File :{input_file} Not Found")
    except Exception as e:
@@ -75,22 +75,29 @@ def convert_xmlToJson(input_file,output_file):
  
  #Get the Input and Output Files
 def get_InputOutput():
-   parser=argparse.ArgumentParser(description="Converter Metada from Xml to Json")
+   parser=argparse.ArgumentParser(description="Converter Atlas Metadata  from Xml to Json")
    parser.add_argument("input",nargs="?",help="Xml Input File")
    parser.add_argument("-o","--output", default="",help="Json Output File")
+   parser.add_argument("-i","--interactive",action="store_true",help="Request Args by Console")
+   
    args=parser.parse_args()
    input_file=args.input
    output_file=args.output
    if(not input_file):
-      input_file=input("Enter the Input File (ej Filename.xml)\n").strip()
-      if(not input_file):
-        return {"input":"" ,"output":"","message":"Input File Invalid","Succes":False}
+      if(args.interactive):
+         input_file=input("Enter the Input File (ej Filename.xml)\n").strip()
+         if(not input_file):
+            return {"input":"" ,"output":"","message":"Input File Invalid","Succes":False}
+         output_file=input("Enter the Output File (ej Filename.json) , Leave in Blank for use Same Name as Input File\n")
+      else:
+        parser.error("Enter Filename or use (--interactive)")
+        
    input_src=Path(input_file)
    if(input_src.suffix.lower()!=".xml" and not input_src.exists()):
       input_src=Path(f"{input_file}.xml") 
    
    output_src=None
-   if(output_file==""):
+   if(not output_file):
       output_src=input_src.with_suffix(".json")
    else:
      output_src=Path(output_file)
