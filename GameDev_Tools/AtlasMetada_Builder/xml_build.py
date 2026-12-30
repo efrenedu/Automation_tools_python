@@ -8,7 +8,7 @@ import struct
 PNG_SIG=b"\x89PNG\r\n\x1a\n"
 
 #Build the Xml Metada File
-def Build_XML(output,atlas_image,grid_size,margin,separation):
+def Build_XML(output,atlas_image,grid_size,margin,separation,row_arg,column_arg,base_name):
    width_atlas=0
    height_atlas=0
    header_Image=None
@@ -36,6 +36,13 @@ def Build_XML(output,atlas_image,grid_size,margin,separation):
    #Calculate Columns and Rows
    row_count=int(math.floor(height_atlas/(grid_size+separation)))
    col_count=int(math.floor(width_atlas/(grid_size+separation)))
+  
+   if(row_arg!=None):
+      if(row_arg<=row_count):
+          row_count=row_arg
+   if(column_arg!=None):
+      if(column_arg<=col_count):
+          col_count=column_arg
    atlas_basePath=os.path.basename(str(atlas_image))
    
    #Save Data to Write in Document
@@ -54,10 +61,14 @@ def Build_XML(output,atlas_image,grid_size,margin,separation):
    grid_str=str(grid_size)
    sprite_count=0
    #Build the Sprites
-   for i in range(0,row_count+1):
-      for j in range(0, col_count+1):
+   prefix_sprite="sprite"
+   if(base_name!=None):
+      prefix_sprite=base_name
+   for i in range(0,row_count):
+      for j in range(0, col_count):
         fragments=[]
-        name_spr=f"sprite{sprite_count}.png"
+        number_str=str(sprite_count) if sprite_count>=10 else "0"+str(sprite_count)
+        name_spr=f"{prefix_sprite}_{number_str}.png"
         next_x=separation+((grid_size+separation)*j)
         next_y=separation+((grid_size+separation)*i)
         fragments.append(f'    <sprite n={name_spr} x="')
@@ -92,6 +103,10 @@ def get_InputOutput():
    parser.add_argument("input",nargs="*",help="Image File , Grid Size , Sprites Separation and Margin Atlas")
    parser.add_argument("-i","--interactive",action="store_true",help="request args by console")
    parser.add_argument("-o","--output",default="",help="Output Xml FileName")
+   parser.add_argument("--columns",type=int ,default=None,help="Columns to use for Build the Metada")
+   parser.add_argument("--rows",type=int,default=None,help="Rows to use for Build the Metada")
+   parser.add_argument("--prefix",type=str,default=None,help="Base Name for the Sprites")
+   
    args=parser.parse_args()
    input_dat=args.input
    input_src=None
@@ -100,25 +115,40 @@ def get_InputOutput():
    separation=0
    input_file=""
    output_file=args.output
+   column_count=args.columns
+   row_count=args.rows
+   prefix=args.prefix
+   
    output_src=None
    if(not input_dat):
       if(args.interactive):
          input_file=input("Enter the Image File (ej atlas.png)\n").strip()
          if(not input_file):
-               return {"output":None,"image":None ,"grid_size":0,"margin":0,"separation":0,"message":"Image Filename Invalid","success":False}
+               return {"output":None,"image":None ,"grid_size":0,"margin":0,"separation":0,"Rows":None,"Columns":None,"prefix":None,"message":"Image Filename Invalid","success":False}
    
          input_src=Path(input_file) 
-         output_file=input("Enter the Output FileName(ej atlas.xml)").strip()
+         output_file=input("Enter the Output FileName(ej atlas.xml), Leave in Blank for Use Same Name as Image\n").strip()
          grid_size=input("Enter Grid Size in Pixels\n")
          margin=input("Enter Atlas Margin in Pixels\n")
          separation=input("Enter Sprites Separation in Pixels\n")
+         row_count=input("Enter Number the Row to Use of Atlas,Leave in Blank for Calculate Value\n")
+         column_count=input("Enter Number the Columns to Use of Atlas ,Leave in Blank for Calculate Value \n")
+         prefix=input("Enter Base Name of Sprites, Leave in Blank for use Default Value \n")
          try:
              grid_size=int(grid_size)
              margin=int(margin)
              separation=int(separation)
          except:
-             return {"output":None,"image":None ,"grid_size":0,"margin":0,"separation":0,"message":"Grid Size, Margin and Separation must be Numbers","success":False}
-   
+             return {"output":None,"image":None ,"grid_size":0,"margin":0,"separation":0,"Rows":None,"Columns":None,"prefix":None,"message":"Grid Size, Margin and Separation must be Numbers","success":False}
+         
+         if(row_count):
+            row_count=int(row_count) if row_count.isdigit() else None
+         else:
+            row_count=None
+         if(column_count):
+            column_count=int(column_count) if column_count.isdigit() else None
+         else:
+            column_count=None
       else:
            parser.error("Enter Filename ,Grid Size, Margin and Separation or use (--interactive)")
           
@@ -135,8 +165,12 @@ def get_InputOutput():
          margin=int(margin)
          separation=int(separation)
       except:
-         return {"output":None,"image":None ,"grid_size":0,"margin":0,"separation":0,"message":"Grid Size, Margin and Separation must be Numbers","success":False}
+         return {"output":None,"image":None ,"grid_size":0,"margin":0,"separation":0,"Rows":None,"Columns":None,"prefix":None,"message":"Grid Size, Margin and Separation must be Numbers","success":False}
    
+   if(prefix!=None):
+      if(len(prefix)<=0):
+         prefix=None
+       
    if(input_src.suffix.lower()!=".png" and not input_src.exists()):
         input_src=Path(f"{input_file}.png") 
    if(not output_file):
@@ -145,10 +179,10 @@ def get_InputOutput():
        output_src=Path(output_file)  
        if(output_src.suffix.lower()!=".xml"):
           output_src=Path(f"{output_file}.xml") 
-   return{"output":output_src,"image":input_src ,"grid_size":grid_size,"margin":margin,"separation":separation,"message":"","success":True}
+   return{"output":output_src,"image":input_src ,"grid_size":grid_size,"margin":margin,"separation":separation,"Rows":row_count,"Columns":column_count,"prefix":prefix,"message":"","success":True}
      
 if __name__=="__main__":
    data=get_InputOutput()
    if(data["success"]==False):
        raise SystemExit(data["message"])
-   Build_XML(data["output"],data["image"],data["grid_size"],data["margin"],data["separation"])
+   Build_XML(data["output"],data["image"],data["grid_size"],data["margin"],data["separation"],data["Rows"],data["Columns"],data["prefix"])

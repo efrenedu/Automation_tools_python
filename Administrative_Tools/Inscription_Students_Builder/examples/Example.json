@@ -1,0 +1,884 @@
+{
+    "students_list": [
+        {
+            "estudiante": {
+                "cedula": "E-32720097",
+                "ID_Student": 32720097,
+                "nombre": "Sara",
+                "apellido": "Gomez",
+                "segundo_nombre": "Elena",
+                "segundo_apellido": "Hernandez",
+                "salud": "de reposo",
+                "estatus": "activo",
+                "año_curso": "5",
+                "sector": "Las Delicias",
+                "municipio": "t",
+                "casa": "casa 134",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "femenino"
+            },
+            "representante": {
+                "cedula": "V-12401319",
+                "nombre": "Jesus",
+                "apellido": "Gomez",
+                "segundo_nombre": "Miguel",
+                "segundo_apellido": "Perez",
+                "sector": "Las Delicias",
+                "municipio": "t",
+                "casa": "casa 134",
+                "telefono": "04248444999",
+                "correo": "Jesus1@gmail.com",
+                "ocupación": "Enfermero/a",
+                "parentesco": "bisnieta"
+            },
+            "sección": "1-B",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "V-34785118",
+                "ID_Student": 34785118,
+                "nombre": "Miguel",
+                "apellido": "Aguilar",
+                "segundo_nombre": "Oscar",
+                "segundo_apellido": "Perez",
+                "salud": "desnutrido",
+                "estatus": "activo",
+                "año_curso": "4",
+                "sector": "Las Delicias",
+                "municipio": "i",
+                "casa": "casa 89",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "masculino"
+            },
+            "representante": {
+                "cedula": "E-11486945",
+                "nombre": "Sara",
+                "apellido": "Perez",
+                "segundo_nombre": "Carmen",
+                "segundo_apellido": "Aguilar",
+                "sector": "Las Delicias",
+                "municipio": "i",
+                "casa": "casa 89",
+                "telefono": "04241106015",
+                "correo": "Sara2@gmail.com",
+                "ocupación": "Comerciante",
+                "parentesco": "nieto"
+            },
+            "sección": "2-B",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "E-29985435",
+                "ID_Student": 29985435,
+                "nombre": "Elena",
+                "apellido": "Rodriguez",
+                "segundo_nombre": "Sara",
+                "segundo_apellido": "Rodriguez",
+                "salud": "de reposo",
+                "estatus": "activo",
+                "año_curso": "4",
+                "sector": "El Limón",
+                "municipio": "a",
+                "casa": "casa 278",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "femenino"
+            },
+            "representante": {
+                "cedula": "E-12315704",
+                "nombre": "Elena",
+                "apellido": "Rodriguez",
+                "segundo_nombre": "Sara",
+                "segundo_apellido": "Martinez",
+                "sector": "El Limón",
+                "municipio": "a",
+                "casa": "casa 278",
+                "telefono": "04244970780",
+                "correo": "Elena3@gmail.com",
+                "ocupación": "Docente",
+                "parentesco": "hija"
+            },
+            "sección": "1-A",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "E-28250262",
+                "ID_Student": 28250262,
+                "nombre": "Jesus",
+                "apellido": "Hernandez",
+                "segundo_nombre": "Oscar",
+                "segundo_apellido": "Gomez",
+                "salud": "saludable",
+                "estatus": "activo",
+                "año_curso": "3",
+                "sector": "La Coromoto",
+                "municipio": "o",
+                "casa": "casa 59",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "masculino"
+            },
+            "representante": {
+                "cedula": "V-15491038",
+                "nombre": "Jesus",
+                "apellido": "Hernandez",
+                "segundo_nombre": "Luis",
+                "segundo_apellido": "Gomez",
+                "sector": "La Coromoto",
+                "municipio": "o",
+                "casa": "casa 59",
+                "telefono": "04246130876",
+                "correo": "Jesus4@gmail.com",
+                "ocupación": "Enfermero/a",
+                "parentesco": "hijo"
+            },
+            "sección": "1-B",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "V-30724951",
+                "ID_Student": 30724951,
+                "nombre": "Jesus",
+                "apellido": "Perez",
+                "segundo_nombre": "Miguel",
+                "segundo_apellido": "Hernandez",
+                "salud": "desnutrido",
+                "estatus": "activo",
+                "año_curso": "5",
+                "sector": "La Coromoto",
+                "municipio": "r",
+                "casa": "casa 488",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "masculino"
+            },
+            "representante": {
+                "cedula": "E-17465974",
+                "nombre": "Elena",
+                "apellido": "Hernandez",
+                "segundo_nombre": "Carmen",
+                "segundo_apellido": "Rodriguez",
+                "sector": "La Coromoto",
+                "municipio": "r",
+                "casa": "casa 488",
+                "telefono": "04241118992",
+                "correo": "Elena5@gmail.com",
+                "ocupación": "Comerciante",
+                "parentesco": "sobrino"
+            },
+            "sección": "1-B",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "V-31807583",
+                "ID_Student": 31807583,
+                "nombre": "Daniela",
+                "apellido": "Martinez",
+                "segundo_nombre": "Elena",
+                "segundo_apellido": "Aguilar",
+                "salud": "desnutrido",
+                "estatus": "activo",
+                "año_curso": "4",
+                "sector": "Las Delicias",
+                "municipio": "a",
+                "casa": "casa 823",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "femenino"
+            },
+            "representante": {
+                "cedula": "E-13779735",
+                "nombre": "Sofia",
+                "apellido": "Aguilar",
+                "segundo_nombre": "Carmen",
+                "segundo_apellido": "Perez",
+                "sector": "Las Delicias",
+                "municipio": "a",
+                "casa": "casa 823",
+                "telefono": "04241267542",
+                "correo": "Sofia6@gmail.com",
+                "ocupación": "Enfermero/a",
+                "parentesco": "sobrina"
+            },
+            "sección": "2-B",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "E-32879288",
+                "ID_Student": 32879288,
+                "nombre": "Sofia",
+                "apellido": "Perez",
+                "segundo_nombre": "Carmen",
+                "segundo_apellido": "Gomez",
+                "salud": "con problemas",
+                "estatus": "activo",
+                "año_curso": "5",
+                "sector": "El Limón",
+                "municipio": "r",
+                "casa": "casa 424",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "femenino"
+            },
+            "representante": {
+                "cedula": "V-14050701",
+                "nombre": "Daniela",
+                "apellido": "Gomez",
+                "segundo_nombre": "Elena",
+                "segundo_apellido": "Gomez",
+                "sector": "El Limón",
+                "municipio": "r",
+                "casa": "casa 424",
+                "telefono": "04249488921",
+                "correo": "Daniela7@gmail.com",
+                "ocupación": "Policía",
+                "parentesco": "bisnieta"
+            },
+            "sección": "4-B",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "V-31959358",
+                "ID_Student": 31959358,
+                "nombre": "Luis",
+                "apellido": "Martinez",
+                "segundo_nombre": "Miguel",
+                "segundo_apellido": "Martinez",
+                "salud": "saludable",
+                "estatus": "activo",
+                "año_curso": "2",
+                "sector": "Las Delicias",
+                "municipio": "i",
+                "casa": "casa 691",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "masculino"
+            },
+            "representante": {
+                "cedula": "V-12240039",
+                "nombre": "Oscar",
+                "apellido": "Martinez",
+                "segundo_nombre": "Carlos",
+                "segundo_apellido": "Rodriguez",
+                "sector": "Las Delicias",
+                "municipio": "i",
+                "casa": "casa 691",
+                "telefono": "04245088709",
+                "correo": "Oscar8@gmail.com",
+                "ocupación": "Comerciante",
+                "parentesco": "sobrino"
+            },
+            "sección": "4-A",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "V-34113933",
+                "ID_Student": 34113933,
+                "nombre": "Sofia",
+                "apellido": "Rodriguez",
+                "segundo_nombre": "Carmen",
+                "segundo_apellido": "Martinez",
+                "salud": "con problemas",
+                "estatus": "activo",
+                "año_curso": "4",
+                "sector": "Caña de Azúcar",
+                "municipio": "d",
+                "casa": "casa 653",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "femenino"
+            },
+            "representante": {
+                "cedula": "V-11112390",
+                "nombre": "Oscar",
+                "apellido": "Rodriguez",
+                "segundo_nombre": "Luis",
+                "segundo_apellido": "Gomez",
+                "sector": "Caña de Azúcar",
+                "municipio": "d",
+                "casa": "casa 653",
+                "telefono": "04241624344",
+                "correo": "Oscar9@gmail.com",
+                "ocupación": "Docente",
+                "parentesco": "sobrina"
+            },
+            "sección": "1-A",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "E-28066288",
+                "ID_Student": 28066288,
+                "nombre": "Jesus",
+                "apellido": "Hernandez",
+                "segundo_nombre": "Carlos",
+                "segundo_apellido": "Gomez",
+                "salud": "saludable",
+                "estatus": "activo",
+                "año_curso": "4",
+                "sector": "El Paseo",
+                "municipio": "o",
+                "casa": "casa 948",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "masculino"
+            },
+            "representante": {
+                "cedula": "V-11066397",
+                "nombre": "Sofia",
+                "apellido": "Gomez",
+                "segundo_nombre": "Sara",
+                "segundo_apellido": "Aguilar",
+                "sector": "El Paseo",
+                "municipio": "o",
+                "casa": "casa 948",
+                "telefono": "04242001671",
+                "correo": "Sofia10@gmail.com",
+                "ocupación": "Policía",
+                "parentesco": "bisnieto"
+            },
+            "sección": "4-B",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "E-29435901",
+                "ID_Student": 29435901,
+                "nombre": "Daniela",
+                "apellido": "Aguilar",
+                "segundo_nombre": "Carmen",
+                "segundo_apellido": "Hernandez",
+                "salud": "saludable",
+                "estatus": "activo",
+                "año_curso": "4",
+                "sector": "Las Delicias",
+                "municipio": "t",
+                "casa": "casa 375",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "femenino"
+            },
+            "representante": {
+                "cedula": "E-11237099",
+                "nombre": "Elena",
+                "apellido": "Hernandez",
+                "segundo_nombre": "Sara",
+                "segundo_apellido": "Perez",
+                "sector": "Las Delicias",
+                "municipio": "t",
+                "casa": "casa 375",
+                "telefono": "04248477468",
+                "correo": "Elena11@gmail.com",
+                "ocupación": "Enfermero/a",
+                "parentesco": "bisnieta"
+            },
+            "sección": "5-A",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "V-30081012",
+                "ID_Student": 30081012,
+                "nombre": "Oscar",
+                "apellido": "Rodriguez",
+                "segundo_nombre": "Miguel",
+                "segundo_apellido": "Gomez",
+                "salud": "desnutrido",
+                "estatus": "activo",
+                "año_curso": "1",
+                "sector": "Caña de Azúcar",
+                "municipio": "r",
+                "casa": "casa 618",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "masculino"
+            },
+            "representante": {
+                "cedula": "E-16334491",
+                "nombre": "Elena",
+                "apellido": "Gomez",
+                "segundo_nombre": "Elena",
+                "segundo_apellido": "Perez",
+                "sector": "Caña de Azúcar",
+                "municipio": "r",
+                "casa": "casa 618",
+                "telefono": "04241066346",
+                "correo": "Elena12@gmail.com",
+                "ocupación": "Mecánico",
+                "parentesco": "hijo"
+            },
+            "sección": "3-A",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "V-32538683",
+                "ID_Student": 32538683,
+                "nombre": "Luis",
+                "apellido": "Perez",
+                "segundo_nombre": "Carlos",
+                "segundo_apellido": "Rodriguez",
+                "salud": "con problemas",
+                "estatus": "activo",
+                "año_curso": "5",
+                "sector": "Las Delicias",
+                "municipio": "t",
+                "casa": "casa 893",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "masculino"
+            },
+            "representante": {
+                "cedula": "V-17043369",
+                "nombre": "Elena",
+                "apellido": "Rodriguez",
+                "segundo_nombre": "Carmen",
+                "segundo_apellido": "Martinez",
+                "sector": "Las Delicias",
+                "municipio": "t",
+                "casa": "casa 893",
+                "telefono": "04244547712",
+                "correo": "Elena13@gmail.com",
+                "ocupación": "Docente",
+                "parentesco": "nieto"
+            },
+            "sección": "2-A",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "V-34554273",
+                "ID_Student": 34554273,
+                "nombre": "Luis",
+                "apellido": "Gomez",
+                "segundo_nombre": "Carlos",
+                "segundo_apellido": "Perez",
+                "salud": "desnutrido",
+                "estatus": "activo",
+                "año_curso": "3",
+                "sector": "La Coromoto",
+                "municipio": "t",
+                "casa": "casa 608",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "masculino"
+            },
+            "representante": {
+                "cedula": "E-14328832",
+                "nombre": "Luis",
+                "apellido": "Gomez",
+                "segundo_nombre": "Carlos",
+                "segundo_apellido": "Aguilar",
+                "sector": "La Coromoto",
+                "municipio": "t",
+                "casa": "casa 608",
+                "telefono": "04249612724",
+                "correo": "Luis14@gmail.com",
+                "ocupación": "Enfermero/a",
+                "parentesco": "bisnieto"
+            },
+            "sección": "4-A",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "E-32739171",
+                "ID_Student": 32739171,
+                "nombre": "Sara",
+                "apellido": "Rodriguez",
+                "segundo_nombre": "Sara",
+                "segundo_apellido": "Martinez",
+                "salud": "con problemas",
+                "estatus": "activo",
+                "año_curso": "4",
+                "sector": "El Paseo",
+                "municipio": "o",
+                "casa": "casa 300",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "femenino"
+            },
+            "representante": {
+                "cedula": "E-16021285",
+                "nombre": "Carlos",
+                "apellido": "Rodriguez",
+                "segundo_nombre": "Oscar",
+                "segundo_apellido": "Gomez",
+                "sector": "El Paseo",
+                "municipio": "o",
+                "casa": "casa 300",
+                "telefono": "04244515568",
+                "correo": "Carlos15@gmail.com",
+                "ocupación": "Policía",
+                "parentesco": "nieta"
+            },
+            "sección": "5-A",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "E-28844296",
+                "ID_Student": 28844296,
+                "nombre": "Carlos",
+                "apellido": "Hernandez",
+                "segundo_nombre": "Miguel",
+                "segundo_apellido": "Aguilar",
+                "salud": "saludable",
+                "estatus": "activo",
+                "año_curso": "5",
+                "sector": "Caña de Azúcar",
+                "municipio": "d",
+                "casa": "casa 517",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "masculino"
+            },
+            "representante": {
+                "cedula": "V-13646437",
+                "nombre": "Daniela",
+                "apellido": "Aguilar",
+                "segundo_nombre": "Sara",
+                "segundo_apellido": "Aguilar",
+                "sector": "Caña de Azúcar",
+                "municipio": "d",
+                "casa": "casa 517",
+                "telefono": "04244836840",
+                "correo": "Daniela16@gmail.com",
+                "ocupación": "Enfermero/a",
+                "parentesco": "hijo"
+            },
+            "sección": "4-A",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "V-33131284",
+                "ID_Student": 33131284,
+                "nombre": "Jesus",
+                "apellido": "Hernandez",
+                "segundo_nombre": "Miguel",
+                "segundo_apellido": "Martinez",
+                "salud": "desnutrido",
+                "estatus": "activo",
+                "año_curso": "2",
+                "sector": "Caña de Azúcar",
+                "municipio": "d",
+                "casa": "casa 963",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "masculino"
+            },
+            "representante": {
+                "cedula": "E-12806098",
+                "nombre": "Miguel",
+                "apellido": "Hernandez",
+                "segundo_nombre": "Luis",
+                "segundo_apellido": "Rodriguez",
+                "sector": "Caña de Azúcar",
+                "municipio": "d",
+                "casa": "casa 963",
+                "telefono": "04243967160",
+                "correo": "Miguel17@gmail.com",
+                "ocupación": "Policía",
+                "parentesco": "nieto"
+            },
+            "sección": "4-B",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "V-29662920",
+                "ID_Student": 29662920,
+                "nombre": "Miguel",
+                "apellido": "Rodriguez",
+                "segundo_nombre": "Jesus",
+                "segundo_apellido": "Aguilar",
+                "salud": "desnutrido",
+                "estatus": "activo",
+                "año_curso": "5",
+                "sector": "El Paseo",
+                "municipio": "r",
+                "casa": "casa 315",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "masculino"
+            },
+            "representante": {
+                "cedula": "V-16638345",
+                "nombre": "Daniela",
+                "apellido": "Aguilar",
+                "segundo_nombre": "Elena",
+                "segundo_apellido": "Gomez",
+                "sector": "El Paseo",
+                "municipio": "r",
+                "casa": "casa 315",
+                "telefono": "04243016536",
+                "correo": "Daniela18@gmail.com",
+                "ocupación": "Comerciante",
+                "parentesco": "bisnieto"
+            },
+            "sección": "3-A",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "V-32285327",
+                "ID_Student": 32285327,
+                "nombre": "Luis",
+                "apellido": "Hernandez",
+                "segundo_nombre": "Carlos",
+                "segundo_apellido": "Gomez",
+                "salud": "con problemas",
+                "estatus": "activo",
+                "año_curso": "4",
+                "sector": "La Coromoto",
+                "municipio": "t",
+                "casa": "casa 479",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "masculino"
+            },
+            "representante": {
+                "cedula": "E-13109544",
+                "nombre": "Jesus",
+                "apellido": "Hernandez",
+                "segundo_nombre": "Miguel",
+                "segundo_apellido": "Hernandez",
+                "sector": "La Coromoto",
+                "municipio": "t",
+                "casa": "casa 479",
+                "telefono": "04247447840",
+                "correo": "Jesus19@gmail.com",
+                "ocupación": "Docente",
+                "parentesco": "bisnieto"
+            },
+            "sección": "2-A",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        },
+        {
+            "estudiante": {
+                "cedula": "E-32909423",
+                "ID_Student": 32909423,
+                "nombre": "Oscar",
+                "apellido": "Aguilar",
+                "segundo_nombre": "Jesus",
+                "segundo_apellido": "Martinez",
+                "salud": "desnutrido",
+                "estatus": "activo",
+                "año_curso": "3",
+                "sector": "La Coromoto",
+                "municipio": "r",
+                "casa": "casa 950",
+                "expediente_src": "...",
+                "expediente_foto": "...",
+                "colegio": "U.E. Test",
+                "genero": "masculino"
+            },
+            "representante": {
+                "cedula": "E-10376184",
+                "nombre": "Miguel",
+                "apellido": "Aguilar",
+                "segundo_nombre": "Jesus",
+                "segundo_apellido": "Aguilar",
+                "sector": "La Coromoto",
+                "municipio": "r",
+                "casa": "casa 950",
+                "telefono": "04244531521",
+                "correo": "Miguel20@gmail.com",
+                "ocupación": "Comerciante",
+                "parentesco": "nieto"
+            },
+            "sección": "3-A",
+            "tipo_inscripcion": "nuevo ingreso",
+            "materias_pendientes": {
+                "cursa": "False",
+                "materias_list": []
+            },
+            "repitiendo": {
+                "repitiendo": "False",
+                "areas": []
+            }
+        }
+    ]
+}

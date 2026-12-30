@@ -1,0 +1,874 @@
+{
+  "Pantalla_Name": "auditoria",
+  "Widgets": [
+    {
+      "Type": "CTkFrame",
+      "Propiedades": {
+        "Color": [
+          "white",
+          "white"
+        ],
+        "Id": "caja1_cp",
+        "Ev": "None",
+        "Corner_Radious": "12",
+        "Initial_state": "True",
+        "Intern_Position": {
+          "Column": 0,
+          "Row": 0
+        },
+        "Master": "None",
+        "Scroll": "False",
+        "Border_Color": [
+          "white",
+          "white"
+        ],
+        "ScrollBar_Color": [
+          "white",
+          "white"
+        ],
+        "ScrollBar_Hover_Color": [
+          "white",
+          "white"
+        ]
+      },
+      "Posicion": {
+        "column": 1,
+        "columnspan": "None",
+        "column_weight": 1,
+        "row": 1,
+        "row_weight": 1,
+        "padx": 40,
+        "pady": 50,
+        "porcent_parent": {
+          "Width": 0.8,
+          "Height": 0.8
+        },
+        "propagate": "True",
+        "sticky": "ew"
+      }
+    },
+    {
+      "Type": "CTkLabel",
+      "Propiedades": {
+        "Text": "AUDITORIA",
+        "Text_Color": [
+          "black",
+          "black"
+        ],
+        "Fg_Color": "transparent",
+        "Id": "label1_cp",
+        "Ev": "None",
+        "Panel_Id": "auditoria",
+        "Master": "caja1_cp",
+        "Initial_state": "True",
+        "Intern_Position": {
+          "Column": 0,
+          "Row": 0
+        },
+        "Font": {
+          "Name": "Arial",
+          "Size": "15",
+          "Style": "bold"
+        }
+      },
+      "Posicion": {
+        "column": 0,
+        "row": 0,
+        "padx": 10,
+        "pady": 10,
+        "sticky": "ew",
+        "columnspan": "None"
+      }
+    },
+    {
+      "Type": "CTkFrame",
+      "Propiedades": {
+        "Color": [
+          "white",
+          "white"
+        ],
+        "Id": "caja2_cp",
+        "Ev": "None",
+        "Corner_Radious": "12",
+        "Initial_state": "True",
+        "Intern_Position": {
+          "Column": 0,
+          "Row": 0
+        },
+        "Master": "caja1_cp",
+        "Scroll": "False",
+        "Border_Color": [
+          "white",
+          "white"
+        ],
+        "ScrollBar_Color": [
+          "white",
+          "white"
+        ],
+        "ScrollBar_Hover_Color": [
+          "white",
+          "white"
+        ]
+      },
+      "Posicion": {
+        "column": 0,
+        "columnspan": "None",
+        "column_weight": 1,
+        "row": 1,
+        "row_weight": 1,
+        "padx": 5,
+        "pady": 10,
+        "porcent_parent": {
+          "Width": 0.8,
+          "Height": 0.8
+        },
+        "propagate": "True",
+        "sticky": "ew"
+      }
+    },
+    {
+      "Type": "CTkLabel",
+      "Propiedades": {
+        "Text": "filtro aplicar:",
+        "Text_Color": [
+          "black",
+          "black"
+        ],
+        "Fg_Color": "transparent",
+        "Id": "label1_cp",
+        "Ev": "None",
+        "Panel_Id": "auditoria",
+        "Master": "caja1_cp",
+        "Initial_state": "True",
+        "Intern_Position": {
+          "Column": 0,
+          "Row": 0
+        },
+        "Font": {
+          "Name": "Arial",
+          "Size": "15",
+          "Style": "normal"
+        }
+      },
+      "Posicion": {
+        "column": 0,
+        "row": 1,
+        "padx": 10,
+        "pady": 10,
+        "sticky": "ew",
+        "columnspan": "None"
+      }
+    },
+    {
+      "Type": "CTkCombobox",
+      "Propiedades": {
+        "Data": "elegir,desde - hasta,antes de,despues de,usuario,accion realizada",
+        "Fg_Color": [
+          "white",
+          "white"
+        ],
+        "Text_Color": [
+          "black",
+          "black"
+        ],
+        "Hover_Color": [
+          "white",
+          "white"
+        ],
+        "Corner_Radious": "8",
+        "Id": "filtros_cp",
+        "Ev": "constantes.COMBOBOX_LOAD_DATA_AUDITORIA_STADITICAS",
+        "Panel_Id": "auditoria",
+        "Master": "caja1_cp",
+        "Initial_state": "True",
+        "Intern_Position": {
+          "Column": 0,
+          "Row": 1
+        },
+        "Font": {
+          "Name": "Arial",
+          "Size": "12",
+          "Style": "normal"
+        },
+        "Force_Width": "",
+        "Text_Item": [
+          "black",
+          "black"
+        ],
+        "Fg_Item": [
+          "white",
+          "white"
+        ],
+        "Button_Color": [
+          "white",
+          "white"
+        ],
+        "Button__Hover_Color": [
+          "white",
+          "white"
+        ],
+        "Disabled_Color": [
+          "gray",
+          "gray"
+        ],
+        "Disabled_TextColor": [
+          "gray",
+          "gray"
+        ],
+        "Disabled_ButtonColor": [
+          "gray",
+          "gray"
+        ]
+      },
+      "Posicion": {
+        "column": 0,
+        "row": 1,
+        "padx": 10,
+        "pady": 10,
+        "sticky": "ew"
+      }
+    },
+    {
+      "Type": "CTkText_field",
+      "Propiedades": {
+        "Text_Color": [
+          "black",
+          "black"
+        ],
+        "Text_Focus": [
+          "black",
+          "black"
+        ],
+        "Fg_Color": [
+          "white",
+          "white"
+        ],
+        "Fg_Focus": [
+          "white",
+          "white"
+        ],
+        "Disabled_Color": [
+          "gray",
+          "gray"
+        ],
+        "Disabled_TextColor": [
+          "gray",
+          "gray"
+        ],
+        "Placeholder_Text_Color": [
+          "gray",
+          "gray"
+        ],
+        "Id": "identificador_cp",
+        "Ev": "None",
+        "Panel_Id": "auditoria",
+        "Corner_Radious": "8",
+        "Master": "caja1_cp",
+        "Placeholder_Text": "",
+        "Initial_state": "True",
+        "Intern_Position": {
+          "Column": 2,
+          "Row": 1
+        },
+        "Font": {
+          "Name": "Arial",
+          "Size": "15",
+          "Style": "normal"
+        }
+      },
+      "Posicion": {
+        "column": 0,
+        "row": 1,
+        "padx": 0,
+        "pady": 15,
+        "sticky": "ew"
+      }
+    },
+    {
+      "Type": "CTkLabel",
+      "Propiedades": {
+        "Text": "desde:",
+        "Text_Color": [
+          "black",
+          "black"
+        ],
+        "Fg_Color": "transparent",
+        "Id": "label1",
+        "Ev": "None",
+        "Panel_Id": "auditoria",
+        "Master": "caja1_cp",
+        "Initial_state": "False",
+        "Intern_Position": {
+          "Column": 2,
+          "Row": 0
+        },
+        "Font": {
+          "Name": "Arial",
+          "Size": "15",
+          "Style": "normal"
+        }
+      },
+      "Posicion": {
+        "column": 0,
+        "row": 1,
+        "padx": 5,
+        "pady": 0,
+        "sticky": "ew",
+        "columnspan": "None"
+      }
+    },
+    {
+      "Type": "CTkLabel",
+      "Propiedades": {
+        "Text": "hasta:",
+        "Text_Color": [
+          "black",
+          "black"
+        ],
+        "Fg_Color": "transparent",
+        "Id": "label2",
+        "Ev": "None",
+        "Panel_Id": "auditoria",
+        "Master": "caja1_cp",
+        "Initial_state": "False",
+        "Intern_Position": {
+          "Column": 3,
+          "Row": 0
+        },
+        "Font": {
+          "Name": "Arial",
+          "Size": "15",
+          "Style": "normal"
+        }
+      },
+      "Posicion": {
+        "column": 0,
+        "row": 1,
+        "padx": 5,
+        "pady": 0,
+        "sticky": "ew",
+        "columnspan": "None"
+      }
+    },
+    {
+      "Type": "CTkText_field",
+      "Propiedades": {
+        "Text_Color": [
+          "black",
+          "black"
+        ],
+        "Text_Focus": [
+          "black",
+          "black"
+        ],
+        "Fg_Color": [
+          "white",
+          "white"
+        ],
+        "Fg_Focus": [
+          "white",
+          "white"
+        ],
+        "Disabled_Color": [
+          "gray",
+          "gray"
+        ],
+        "Disabled_TextColor": [
+          "gray",
+          "gray"
+        ],
+        "Placeholder_Text_Color": [
+          "gray",
+          "gray"
+        ],
+        "Id": "fecha1",
+        "Ev": "None",
+        "Panel_Id": "auditoria",
+        "Corner_Radious": "8",
+        "Master": "caja1_cp",
+        "Placeholder_Text": "",
+        "Initial_state": "False",
+        "Intern_Position": {
+          "Column": 2,
+          "Row": 1
+        },
+        "Font": {
+          "Name": "Arial",
+          "Size": "15",
+          "Style": "normal"
+        }
+      },
+      "Posicion": {
+        "column": 0,
+        "row": 1,
+        "padx": 5,
+        "pady": 15,
+        "sticky": "ew"
+      }
+    },
+    {
+      "Type": "CTkText_field",
+      "Propiedades": {
+        "Text_Color": [
+          "black",
+          "black"
+        ],
+        "Text_Focus": [
+          "black",
+          "black"
+        ],
+        "Fg_Color": [
+          "white",
+          "white"
+        ],
+        "Fg_Focus": [
+          "white",
+          "white"
+        ],
+        "Disabled_Color": [
+          "gray",
+          "gray"
+        ],
+        "Disabled_TextColor": [
+          "gray",
+          "gray"
+        ],
+        "Placeholder_Text_Color": [
+          "gray",
+          "gray"
+        ],
+        "Id": "fecha2",
+        "Ev": "None",
+        "Panel_Id": "auditoria",
+        "Corner_Radious": "8",
+        "Master": "caja1_cp",
+        "Placeholder_Text": "",
+        "Initial_state": "False",
+        "Intern_Position": {
+          "Column": 3,
+          "Row": 1
+        },
+        "Font": {
+          "Name": "Arial",
+          "Size": "15",
+          "Style": "normal"
+        }
+      },
+      "Posicion": {
+        "column": 0,
+        "row": 1,
+        "padx": 5,
+        "pady": 15,
+        "sticky": "ew"
+      }
+    },
+    {
+      "Type": "CTkCombobox",
+      "Propiedades": {
+        "Data": "elegir",
+        "Fg_Color": [
+          "white",
+          "white"
+        ],
+        "Text_Color": [
+          "black",
+          "black"
+        ],
+        "Hover_Color": [
+          "white",
+          "white"
+        ],
+        "Corner_Radious": "8",
+        "Id": "identificador_cp2",
+        "Ev": "None",
+        "Panel_Id": "auditoria",
+        "Master": "caja1_cp",
+        "Initial_state": "False",
+        "Intern_Position": {
+          "Column": 2,
+          "Row": 1
+        },
+        "Font": {
+          "Name": "Arial",
+          "Size": "12",
+          "Style": "normal"
+        },
+        "Force_Width": "",
+        "Text_Item": [
+          "black",
+          "black"
+        ],
+        "Fg_Item": [
+          "white",
+          "white"
+        ],
+        "Button_Color": [
+          "white",
+          "white"
+        ],
+        "Button__Hover_Color": [
+          "white",
+          "white"
+        ],
+        "Disabled_Color": [
+          "gray",
+          "gray"
+        ],
+        "Disabled_TextColor": [
+          "gray",
+          "gray"
+        ],
+        "Disabled_ButtonColor": [
+          "gray",
+          "gray"
+        ]
+      },
+      "Posicion": {
+        "column": 0,
+        "row": 1,
+        "padx": 10,
+        "pady": 10,
+        "sticky": "ew"
+      }
+    },
+    {
+      "Type": "CTkButton",
+      "Propiedades": {
+        "Text": "buscar",
+        "Image_Sources": "",
+        "dimension_images": "",
+        "Colors": {
+          "Fg": [
+            "white",
+            "white"
+          ],
+          "Text": [
+            "black",
+            "black"
+          ],
+          "Hover": [
+            "red",
+            "red"
+          ],
+          "Text_Hover": [
+            "yellow",
+            "yellow"
+          ],
+          "Border": [
+            "white",
+            "white"
+          ]
+        },
+        "Id": "buscar",
+        "Ev": "constantes.EV_AUDITORIA",
+        "Panel_Id": "auditoria",
+        "Corner_Radious": "8",
+        "Master": "caja1_cp",
+        "Initial_state": "True",
+        "Intern_Position": {
+          "Column": 4,
+          "Row": 1
+        },
+        "Font": {
+          "Name": "Arial",
+          "Size": "13",
+          "Style": "normal"
+        }
+      },
+      "Posicion": {
+        "column": 0,
+        "row": 1,
+        "padx": 10,
+        "pady": 5,
+        "sticky": "ew"
+      }
+    },
+    {
+      "Type": "CTkFrame",
+      "Propiedades": {
+        "Color": [
+          "white",
+          "white"
+        ],
+        "Id": "caja3_cp",
+        "Ev": "None",
+        "Corner_Radious": "12",
+        "Initial_state": "True",
+        "Intern_Position": {
+          "Column": 0,
+          "Row": 0
+        },
+        "Master": "caja1_cp",
+        "Scroll": "False",
+        "Border_Color": [
+          "white",
+          "white"
+        ],
+        "ScrollBar_Color": [
+          "white",
+          "white"
+        ],
+        "ScrollBar_Hover_Color": [
+          "white",
+          "white"
+        ]
+      },
+      "Posicion": {
+        "column": 0,
+        "columnspan": "None",
+        "column_weight": 1,
+        "row": 2,
+        "row_weight": 1,
+        "padx": 5,
+        "pady": 10,
+        "porcent_parent": {
+          "Width": 0.8,
+          "Height": 0.8
+        },
+        "propagate": "True",
+        "sticky": "ew"
+      }
+    },
+    {
+      "Type": "CTkTable",
+      "Propiedades": {
+        "data": "numero,usuario,fecha,hora,accion",
+        "data_Ids": "#0,#1,#2,#3,#4",
+        "Width_Column": "145",
+        "Heigth_Table": "10",
+        "Colors": {
+          "Bg": "blue",
+          "Fg": "white",
+          "Bg_Select": "yellow",
+          "Fg_Select": "red",
+          "ScrollBar": [
+            "blue",
+            "blue"
+          ],
+          "ScrollBar_Hover": [
+            "blue",
+            "blue"
+          ]
+        },
+        "Id": "table1_cp",
+        "Ev": "None",
+        "Panel_Id": "auditoria",
+        "Master": "caja1_cp",
+        "Initial_state": "True",
+        "Intern_Position": {
+          "Column": 0,
+          "Row": 0
+        }
+      },
+      "Posicion": {
+        "column": 0,
+        "row": 2,
+        "padx": 15,
+        "pady": 5,
+        "sticky": "ew"
+      }
+    },
+    {
+      "Type": "CTkFrame",
+      "Propiedades": {
+        "Color": [
+          "white",
+          "white"
+        ],
+        "Id": "caja4_cp",
+        "Ev": "None",
+        "Corner_Radious": "12",
+        "Initial_state": "True",
+        "Intern_Position": {
+          "Column": 0,
+          "Row": 0
+        },
+        "Master": "caja1_cp",
+        "Scroll": "False",
+        "Border_Color": [
+          "white",
+          "white"
+        ],
+        "ScrollBar_Color": [
+          "white",
+          "white"
+        ],
+        "ScrollBar_Hover_Color": [
+          "white",
+          "white"
+        ]
+      },
+      "Posicion": {
+        "column": 0,
+        "columnspan": "None",
+        "column_weight": 1,
+        "row": 3,
+        "row_weight": 1,
+        "padx": 5,
+        "pady": 5,
+        "porcent_parent": {
+          "Width": 0.8,
+          "Height": 0.8
+        },
+        "propagate": "True",
+        "sticky": "ew"
+      }
+    },
+    {
+      "Type": "CTkButton",
+      "Propiedades": {
+        "Text": "generar reporte",
+        "Image_Sources": "",
+        "dimension_images": "",
+        "Colors": {
+          "Fg": [
+            "white",
+            "white"
+          ],
+          "Text": [
+            "black",
+            "black"
+          ],
+          "Hover": [
+            "red",
+            "red"
+          ],
+          "Text_Hover": [
+            "yellow",
+            "yellow"
+          ],
+          "Border": [
+            "white",
+            "white"
+          ]
+        },
+        "Id": "buscar",
+        "Ev": "constantes. EV_REPORTE_ACCIONES_USUARIOS",
+        "Panel_Id": "auditoria",
+        "Corner_Radious": "8",
+        "Master": "caja1_cp",
+        "Initial_state": "True",
+        "Intern_Position": {
+          "Column": 1,
+          "Row": 0
+        },
+        "Font": {
+          "Name": "Arial",
+          "Size": "13",
+          "Style": "normal"
+        }
+      },
+      "Posicion": {
+        "column": 0,
+        "row": 3,
+        "padx": 5,
+        "pady": 5,
+        "sticky": "ew"
+      }
+    },
+    {
+      "Type": "CTkButton",
+      "Propiedades": {
+        "Text": "limpiar reportes",
+        "Image_Sources": "",
+        "dimension_images": "",
+        "Colors": {
+          "Fg": [
+            "white",
+            "white"
+          ],
+          "Text": [
+            "black",
+            "black"
+          ],
+          "Hover": [
+            "red",
+            "red"
+          ],
+          "Text_Hover": [
+            "yellow",
+            "yellow"
+          ],
+          "Border": [
+            "white",
+            "white"
+          ]
+        },
+        "Id": "limpiar",
+        "Ev": "constantes.EV_LIMPIAR_REPORTES",
+        "Panel_Id": "auditoria",
+        "Corner_Radious": "8",
+        "Master": "caja1_cp",
+        "Initial_state": "True",
+        "Intern_Position": {
+          "Column": 2,
+          "Row": 0
+        },
+        "Font": {
+          "Name": "Arial",
+          "Size": "12",
+          "Style": "normal"
+        }
+      },
+      "Posicion": {
+        "column": 0,
+        "row": 3,
+        "padx": 50,
+        "pady": 5,
+        "sticky": "ew"
+      }
+    },
+    {
+      "Type": "CTkButton",
+      "Propiedades": {
+        "Text": "  volver   ",
+        "Image_Sources": "",
+        "dimension_images": "",
+        "Colors": {
+          "Fg": [
+            "white",
+            "white"
+          ],
+          "Text": [
+            "black",
+            "black"
+          ],
+          "Hover": [
+            "red",
+            "red"
+          ],
+          "Text_Hover": [
+            "yellow",
+            "yellow"
+          ],
+          "Border": [
+            "white",
+            "white"
+          ]
+        },
+        "Id": "volver",
+        "Ev": "constantes.EV_VOLVER",
+        "Panel_Id": "auditoria",
+        "Corner_Radious": "8",
+        "Master": "caja1_cp",
+        "Initial_state": "True",
+        "Intern_Position": {
+          "Column": 0,
+          "Row": 1
+        },
+        "Font": {
+          "Name": "Arial",
+          "Size": "12",
+          "Style": "normal"
+        }
+      },
+      "Posicion": {
+        "column": 0,
+        "row": 3,
+        "padx": 50,
+        "pady": 5,
+        "sticky": "ew"
+      }
+    }
+  ]
+}

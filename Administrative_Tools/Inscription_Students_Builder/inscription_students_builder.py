@@ -5,7 +5,9 @@ from pathlib import Path
 import os
 
 #Build the Indicated Number of Students in Json Format
-def Generate_Students(count=5):
+def Generate_Students(count_students):
+
+    #Default Data for the Random Values of Student Data
     names_female = ["Sara", "Elena", "Carmen", "Daniela", "Sofia"]
     names_male= ["Carlos", "Oscar", "Luis", "Jesus", "Miguel"]
     fullnames = ["Hernandez", "Aguilar", "Martinez", "Perez", "Rodriguez", "Gomez"]
@@ -15,7 +17,8 @@ def Generate_Students(count=5):
     available_jobs = ["Policía", "Docente", "Comerciante", "Enfermero/a", "Mecánico"]
     student_relation=["hijo","sobrino","nieto","bisnieto"]
 
-    students_list = []
+   
+    #Get the Available Data for the Random Values if Exist
     random_data_file="RandomData.json"
     if(os.path.exists(random_data_file)==True):
        #Load Available Random Data to Use for Build the Data
@@ -27,8 +30,10 @@ def Generate_Students(count=5):
           available_jobs=data_json["Ocupations"]
           availables_sectors=data_json["Sectors"]
           muncipality_list=data_json["Municipality_List"]
-          
-    for i in range(count):
+    
+    #Build the Students
+    students_list = []    
+    for i in range(0,count_students):
         is_female = random.choice([True, False])
         target_name = random.choice(names_female if is_female else names_male)
         second_name=random.choice(names_female if is_female else names_male)
@@ -43,7 +48,7 @@ def Generate_Students(count=5):
            municipality = random.choice(muncipality_list[sector])
         house_number = f"casa {random.randint(10, 999)}"
 
-        # Estudiante
+        # Student Data
         Id_student=random.randint(28000000, 35000000)
         nacionality=random.choice(["V","E"])
         student = {
@@ -72,7 +77,8 @@ def Generate_Students(count=5):
         relation=random.choice(student_relation)
         if(is_female):
            relation=relation[:len(relation)-1]+"a"
-        # Representante
+           
+        # Representant Data
         nacionality_representant=random.choice(["V","E"])
         representant = {
             "cedula": f"{nacionality_representant}-{random.randint(10000000, 18000000)}",
@@ -90,12 +96,12 @@ def Generate_Students(count=5):
         }
 
         
-        # Estructura completa de la inscripción
+        # Inscription Data of Student
         inscription = {
             "estudiante": student,
             "representante": representant,
             "sección": random.choice(sections_Availables),
-            "tipo_inscripcion": random.choice(["nuevo ingreso", "regular"]),
+            "tipo_inscripcion": "nuevo ingreso",
             "materias_pendientes": {
                 "cursa": "False",
                 "materias_list": []
@@ -105,22 +111,22 @@ def Generate_Students(count=5):
                 "areas": []
             }
         }
-
         students_list.append(inscription)
 
     return {"students_list": students_list}
     
     
 #Get the Input and Output Data
-def get_InputOutput(default_val=3,default_file="Example.json"):
-   parser=argparse.ArgumentParser(description="Converter Metada from Xml to Json")
-   parser.add_argument("input",nargs="?",help="Xml Input File")
+def get_InputOutput(default_count=20,default_file="Example.json"):
+   parser=argparse.ArgumentParser(description="Inscription Student Builder")
+   parser.add_argument("input",nargs="*",help="Student Count")
    parser.add_argument("-o","--output", default="",help="Json Output File")
+   
    args=parser.parse_args()
    input_count=args.input
    output_file=args.output
    if(not input_count):
-      input_count=default_val
+      input_count=default_count
    output_src=None
    if(output_file==""):
       output_src=Path(default_file)
@@ -131,11 +137,10 @@ def get_InputOutput(default_val=3,default_file="Example.json"):
    output_src.parent.mkdir(parents=True, exist_ok=True)  
    return{"Count":int(input_count) ,"output":output_src}
    
-# Generate Three registers of Students for Test
+# Build The Number of Students Requested
 if __name__=="__main__":
-   data_send=get_InputOutput()
-   
+   data_send=get_InputOutput() 
    data = Generate_Students(data_send["Count"])
    with open(data_send["output"], "w", encoding="utf-8") as f:
        json.dump(data, f, ensure_ascii=False, indent=4)
-   print("Student Build Succesfull")
+   print("Students Data Build Succesfull")
