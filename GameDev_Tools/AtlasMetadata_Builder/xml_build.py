@@ -5,8 +5,8 @@ import argparse
 from pathlib import Path
 import struct
 
-PNG_SIG=b"\x89PNG\r\n\x1a\n"
-
+PNG_Signature=b"\x89PNG\r\n\x1a\n"
+BMP_Signature=b"BM"
 #Build the Xml Metada File
 def Build_XML(output,atlas_image,grid_size,margin,separation,row_arg,column_arg,base_name):
    width_atlas=0
@@ -19,12 +19,12 @@ def Build_XML(output,atlas_image,grid_size,margin,separation,row_arg,column_arg,
    #Read Data of Image   
    with open(atlas_image,"rb") as f:
       header_Image=f.read(26)
-   if(header_Image.startswith(PNG_SIG) and len(header_Image)>=26):
+   if(header_Image[:8]==PNG_Signature and len(header_Image)>=26):
       #Png Image
-      width,height,bit_depth,color_type=struct.unpack(">IIBB",header_Image[16:26])
+      width,height=struct.unpack(">II",header_Image[16:24])
       width_atlas=width
       height_atlas=height
-   elif(header_Image.startswith(b"BM") and len(header_Image)>=26):
+   elif(header_Image[:2]==BMP_Signature  and len(header_Image)>=26):
        #Bmp Image
        width,height=struct.unpack("<ii",header_Image[18:26])
        width_atlas=width
